@@ -1,0 +1,426 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Philosopher', sans-serif;
+}
+
+/* ===== Header ===== */
+.school-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 50px;
+    background-color: #ffffff;
+
+    flex-wrap: wrap;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* Logo Animation */
+.logo img {
+    width: 100px;
+    /* height: auto; */
+    animation: logo-scale 4s infinite alternate;
+    transition: transform 0.3s ease;
+}
+
+@keyframes logo-scale {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.08);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Name */
+.school-name {
+    text-align: center;
+    flex: 1;
+}
+
+.school-name h1 {
+    margin: 0;
+    font-size: 3rem;
+    font-weight: 700;
+    color: red;
+    letter-spacing: 1px;
+}
+
+.school-name p {
+    margin-top: 4px;
+    font-size: 1rem;
+    color: #1c7293;
+    font-weight: 600;
+}
+
+/* WhatsApp */
+.campus a.whatsapp-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 12px;
+    border-radius: 8px;
+    background-color: #25D366;
+    color: #fff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.campus a.whatsapp-link i {
+    font-size: 1.3rem;
+}
+
+.campus a.whatsapp-link:hover {
+    background-color: #20b858;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== Hero / Operators ===== */
+.hero {
+    margin-top: 100px;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #f4f9ff, #eaf3fa);
+}
+
+.hero-content {
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2.5rem;
+    color: #0b3c5d;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+.operator-grid {
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.operator-card {
+    background: #fff;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.operator-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.18);
+}
+
+.symbol {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #1c7293;
+    margin-bottom: 12px;
+}
+
+.operator-card h3 {
+    font-size: 1.3rem;
+    color: #0b3c5d;
+    margin-bottom: 8px;
+}
+
+.operator-card p {
+    font-size: 0.95rem;
+    color: #666;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+}
+
+/* ===== Card Table Generator ===== */
+.table-generator {
+    padding: 60px 20px;
+    background: #f0f7ff;
+}
+
+.generator-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.generator-content h2 {
+    font-size: 2rem;
+    color: #0b3c5d;
+    margin-bottom: 10px;
+}
+
+.generator-content p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.generator-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.generator-form input {
+    padding: 8px 12px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    width: 120px;
+}
+
+.generator-form button {
+    padding: 8px 14px;
+    font-size: 1rem;
+    border-radius: 6px;
+    background: #0b3c5d;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.generator-form button:hover {
+    background: #016c96;
+}
+
+.table-output {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+/* Table Style */
+.table-output table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table-output th,
+.table-output td {
+    border: 1px solid #0b3c5d;
+    padding: 8px;
+    text-align: center;
+}
+
+.table-output th {
+    background: #1c7293;
+    color: #fff;
+}
+
+.table-output td {
+    background: #eaf3fa;
+    color: #0b3c5d;
+}
+
+/* ===== Modal ===== */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.modal-content {
+    background: #fff;
+    margin: 15% auto;
+    padding: 30px 20px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.close {
+    color: #0b3c5d;
+    float: right;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #1c7293;
+}
+
+/* ===== Responsive ===== */
+@media (max-width:768px) {
+    .school-header {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .school-name h1 {
+        font-size: 2rem;
+    }
+
+    .school-name p {
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width:600px) {
+    .hero {
+        padding: 40px 15px;
+        margin-top: 220px;
+    }
+
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+
+    .symbol {
+        font-size: 2.5rem;
+    }
+
+    .operator-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .operator-card p {
+        font-size: 0.85rem;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .campus a.whatsapp-link {
+        font-size: 0.85rem;
+        padding: 5px 10px;
+        gap: 5px;
+    }
+
+    .generator-form input {
+        width: 80px;
+        font-size: 0.9rem;
+    }
+
+    .generator-form button {
+        font-size: 0.9rem;
+        padding: 6px 10px;
+    }
+}
+
+.table-generator {
+    padding: 60px 20px;
+    background: #f0f7ff;
+}
+
+.generator-content {
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+}
+
+.generator-content h2 {
+    font-size: 2rem;
+    color: #0b3c5d;
+    margin-bottom: 10px;
+}
+
+.generator-content p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.generator-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.generator-form input {
+    padding: 8px 12px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+    width: 150px;
+    text-align: center;
+}
+
+.generator-form button {
+    padding: 8px 14px;
+    font-size: 1rem;
+    border-radius: 6px;
+    background: #0b3c5d;
+    color: #fff;
+    transition: 0.3s;
+}
+
+.generator-form button:hover {
+    background: #016c96;
+}
+
+.table-output {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+/* Multiplication Table Container */
+.table-output {
+    background: #eaf3fa;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+    max-width: 400px;
+    margin: 20px auto;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: bold;
+    color: #0b3c5d;
+}
+
+/* Each multiplication line as card */
+.table-output .card {
+    background: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.table-output .card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}

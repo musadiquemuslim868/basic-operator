@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musadique Math Lab</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="school-header">
+    <div class="logo">
+      <img src="./images/logo1.png" alt="Musadique Logo">
+    </div>
+
+    <div class="school-name">
+      <h1>Musadique’s Math Lab</h1>
+      
+    </div>
+
+    <div class="campus">
+      <a href="https://wa.me/923478285550" target="_blank" class="whatsapp-link">
+        <i class="fab fa-whatsapp"></i> 
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero / Operators -->
+  <section class="hero">
+     <section class="table-generator">
+    <div class="generator-content">
+      <h2>Multiplication Table Generator</h2>
+      <p>Enter a number to generate its multiplication table</p>
+
+      <div class="generator-form">
+        <input type="number" id="tableNumber" placeholder="Enter number" min="1">
+        <button id="generateTable">Generate Table</button>
+        <button id="resetTable">Reset</button>
+      </div>
+
+      <div class="table-output" id="tableOutput"></div>
+    </div>
+  </section>
+    <div class="hero-content">
+      <h2>Basic Math Operators</h2>
+      <p>Learn and practice fundamental mathematical operations</p>
+
+      <div class="operator-grid">
+        <button class="operator-card">
+          <span class="symbol">+</span>
+          <h3>Addition</h3>
+          <p>Adding two or more numbers</p>
+        </button>
+
+        <button class="operator-card">
+          <span class="symbol">−</span>
+          <h3>Subtraction</h3>
+          <p>Finding the difference between numbers</p>
+        </button>
+
+        <button class="operator-card">
+          <span class="symbol">×</span>
+          <h3>Multiplication</h3>
+          <p>Repeated addition of numbers</p>
+        </button>
+
+        <button class="operator-card">
+          <span class="symbol">÷</span>
+          <h3>Division</h3>
+          <p>Sharing numbers equally</p>
+        </button>
+
+        <button class="operator-card">
+          <span class="symbol">%</span>
+          <h3>Remainder</h3>
+          <p>Leftover after division</p>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Multiplication Table Generator -->
+ 
+
+  <!-- Modal -->
+  <div id="result-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" id="close-modal">&times;</span>
+      <p id="modal-text"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
